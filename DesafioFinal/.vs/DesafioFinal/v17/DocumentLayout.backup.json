@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vinicius.beltrami\\OneDrive - SWI Consultoria e Sistemas\\\u00C1rea de Trabalho\\C\u00F3digos\\curso-c#\\DesafioFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56C30877-3F35-46A2-9B1D-2BB4EBAE2E18}|DesafioFinal\\DesafioFinal.csproj|c:\\users\\vinicius.beltrami\\onedrive - swi consultoria e sistemas\\\u00E1rea de trabalho\\c\u00F3digos\\curso-c#\\desafiofinal\\desafiofinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C30877-3F35-46A2-9B1D-2BB4EBAE2E18}|DesafioFinal\\DesafioFinal.csproj|solutionrelative:desafiofinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vinicius.beltrami\\OneDrive - SWI Consultoria e Sistemas\\\u00C1rea de Trabalho\\C\u00F3digos\\curso-c#\\DesafioFinal\\DesafioFinal\\Program.cs",
+              "RelativeDocumentMoniker": "DesafioFinal\\Program.cs",
+              "ToolTip": "C:\\Users\\vinicius.beltrami\\OneDrive - SWI Consultoria e Sistemas\\\u00C1rea de Trabalho\\C\u00F3digos\\curso-c#\\DesafioFinal\\DesafioFinal\\Program.cs",
+              "RelativeToolTip": "DesafioFinal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T18:15:19.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

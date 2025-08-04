@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vinicius.beltrami\\OneDrive - SWI Consultoria e Sistemas\\\u00C1rea de Trabalho\\C\u00F3digos\\curso-c#\\Estoque\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AC002EF-9BF6-46AC-85E2-DDBFE20AFBB6}|Estoque\\Estoque.csproj|c:\\users\\vinicius.beltrami\\onedrive - swi consultoria e sistemas\\\u00E1rea de trabalho\\c\u00F3digos\\curso-c#\\estoque\\estoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AC002EF-9BF6-46AC-85E2-DDBFE20AFBB6}|Estoque\\Estoque.csproj|solutionrelative:estoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vinicius.beltrami\\OneDrive - SWI Consultoria e Sistemas\\\u00C1rea de Trabalho\\C\u00F3digos\\curso-c#\\Estoque\\Estoque\\Program.cs",
+              "RelativeDocumentMoniker": "Estoque\\Program.cs",
+              "ToolTip": "C:\\Users\\vinicius.beltrami\\OneDrive - SWI Consultoria e Sistemas\\\u00C1rea de Trabalho\\C\u00F3digos\\curso-c#\\Estoque\\Estoque\\Program.cs",
+              "RelativeToolTip": "Estoque\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T19:42:20.341Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

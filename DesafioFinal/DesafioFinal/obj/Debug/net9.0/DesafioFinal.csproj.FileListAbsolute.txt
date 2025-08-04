@@ -1,0 +1,14 @@
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\DesafioFinal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\DesafioFinal.AssemblyInfoInputs.cache
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\DesafioFinal.AssemblyInfo.cs
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\DesafioFinal.csproj.CoreCompileInputs.cache
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\bin\Debug\net9.0\DesafioFinal.exe
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\bin\Debug\net9.0\DesafioFinal.deps.json
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\bin\Debug\net9.0\DesafioFinal.runtimeconfig.json
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\bin\Debug\net9.0\DesafioFinal.dll
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\bin\Debug\net9.0\DesafioFinal.pdb
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\DesafioFinal.dll
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\refint\DesafioFinal.dll
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\DesafioFinal.pdb
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\DesafioFinal.genruntimeconfig.cache
+C:\Users\vinicius.beltrami\OneDrive - SWI Consultoria e Sistemas\Área de Trabalho\Códigos\curso-c#\DesafioFinal\DesafioFinal\obj\Debug\net9.0\ref\DesafioFinal.dll
